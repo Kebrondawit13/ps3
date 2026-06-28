@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PS3 Reboot Control</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      background: #1c1c1c;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 20px black;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: orange;
+      color: black;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: darkorange;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>🔁 PS3 Reboot Control</h1>
+    <p>Click to restart your PS3</p>
+
+    <button onclick="rebootPS3()">REBOOT PS3</button>
+  </div>
+
+  <script>
+    function rebootPS3() {
+      fetch("http://10.0.0.80/reboot.ps3");
+    }
+  </script>
+
+</body>
+</html>
